@@ -19,7 +19,7 @@ The projects build core skills in data exploration, cleaning, manipulation, visu
 
 ## Tools and Libraries
 
-Python 3.10+, Jupyter, pandas, NumPy, Matplotlib, Seaborn, and ucimlrepo. Setup: `python -m pip install -r requirements.txt`. Open a project's notebook and run all cells from top to bottom. Internet access is required to retrieve the linked public datasets.
+Python 3.10+, Jupyter, pandas, NumPy, Matplotlib, Seaborn, and ucimlrepo. Setup: `python -m pip install -r requirements.txt`. Open a project's notebook and run all cells from top to bottom. Internet access is required to retrieve the linked public datasets. Run `python scripts/validate_portfolio.py` to check the project structure, chart files, Markdown sections, and notebook Python syntax.
 
 ## Project Categories
 
